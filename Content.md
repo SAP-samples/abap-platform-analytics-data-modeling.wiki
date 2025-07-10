@@ -5,7 +5,7 @@ The analytical queries are mostly located in the sub-package /DMO/ANA_FLIGHT_QUE
 * HIE - Hierarchies
 * STR - Structures (1. Measures, 2. Characteristics, 3. Cell)
 
-# CKF - Calculated Key Figures
+# Calculated Key Figures
 ## Introducing restricted measures
 The query **/DMO/ANA_C_RKF_SIMPLE** shows a comparison of a measure for different month. 
 The feature behind is called restricted measure and in CDS the pattern is

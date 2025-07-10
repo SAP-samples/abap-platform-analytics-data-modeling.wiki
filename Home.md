@@ -7,7 +7,7 @@ Clone the SAP flight model into your SAP System & activate it. Afterwards, clone
 The main features that are shown in this repository relate to the analytical queries. The procedure to explore the feature is to find the right query using the content section in this wiki. Then you can review the source code as well as the description and finally open the query using the data preview. This will open the query in the multidimensional Fiori app where you can see the feature as the end user will use it.
 
 The analytical queries are mostly located in the sub-package /DMO/ANA_FLIGHT_QUERY and are organized with the following naming conventions:
-* CKF - Calculated Key Figures - Formulas
+* CKF - [Calculated Key Figures](https://github.com/SAP-samples/abap-platform-analytics-data-modeling/wiki/Calculated-Key-Figures) - Formulas
 * DIM - Dimensions - How to deal with texts, attributes, etc.
 * PAR - Parameters and variables
 * HIE - Hierarchies

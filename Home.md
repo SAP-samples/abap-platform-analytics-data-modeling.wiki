@@ -8,7 +8,7 @@ The main features that are shown in this repository relate to the analytical que
 
 The analytical queries are mostly located in the sub-package /DMO/ANA_FLIGHT_QUERY and are organized with the following naming conventions:
 * CKF - [Calculated Key Figures](https://github.com/SAP-samples/abap-platform-analytics-data-modeling/wiki/Calculated-Key-Figures) - Formulas
-* DIM - Dimensions - How to deal with texts, attributes, etc.
-* PAR - Parameters and variables
+* DIM - [Dimensions](https://github.com/SAP-samples/abap-platform-analytics-data-modeling/wiki/Dimensions) - How to deal with texts, attributes, etc.
+* PAR - [Parameters and Variables](https://github.com/SAP-samples/abap-platform-analytics-data-modeling/wiki/Parameters-and-Variables)
 * HIE - Hierarchies
 * STR - Structures (1. Measures, 2. Characteristics, 3. Cell)

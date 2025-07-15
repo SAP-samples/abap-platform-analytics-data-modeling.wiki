@@ -1,4 +1,4 @@
-The ABAP Platform Examples for Analytical Data Modeling do not only contain code snippets or example analytical queries but also the analytical data model as well as data generators that complete the SAP flight model. So together with the SAP flight model, this repository represents the "Feature Showcase App" for embedded analytics in the ABAP Platform.
+The [ABAP Platform Examples for Analytical Data Modeling](https://github.com/SAP-samples/abap-platform-analytics-data-modeling) do not only contain code snippets or example analytical queries but also the analytical data model as well as data generators that complete the SAP flight model. So together with the SAP flight model, this repository represents the "Feature Showcase App" for embedded analytics in the ABAP Platform.
 
 # Setup
 The basic steps are:
@@ -16,5 +16,6 @@ The analytical queries are mostly located in the sub-package [/DMO/ANA_FLIGHT_QU
 * CKF - [Calculated Key Figures](https://github.com/SAP-samples/abap-platform-analytics-data-modeling/wiki/Calculated-Key-Figures) - Working with formulas
 * DIM - [Dimensions](https://github.com/SAP-samples/abap-platform-analytics-data-modeling/wiki/Dimensions) - How to deal with texts, attributes, etc.
 * PAR - [Parameters and Variables](https://github.com/SAP-samples/abap-platform-analytics-data-modeling/wiki/Parameters-and-Variables)
-* HIE - Hierarchies - Coming Soon
-* STR - Structures (1. Measures, 2. Characteristics, 3. Cell) - Coming Soon
+* HIE - [Hierarchies]()
+* STR - [Structures]() (1. Measures, 2. Characteristics, 3. Cell)
+* OLP - [OLAP Features]()

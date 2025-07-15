@@ -16,6 +16,6 @@ The analytical queries are mostly located in the sub-package [/DMO/ANA_FLIGHT_QU
 * CKF - [Calculated Key Figures](https://github.com/SAP-samples/abap-platform-analytics-data-modeling/wiki/Calculated-Key-Figures) - Working with formulas
 * DIM - [Dimensions](https://github.com/SAP-samples/abap-platform-analytics-data-modeling/wiki/Dimensions) - How to deal with texts, attributes, etc.
 * PAR - [Parameters and Variables](https://github.com/SAP-samples/abap-platform-analytics-data-modeling/wiki/Parameters-and-Variables)
-* HIE - [Hierarchies]()
-* STR - [Structures]() (1. Measures, 2. Characteristics, 3. Cell)
-* OLP - [OLAP Features]()
+* HIE - [Hierarchies](https://github.com/SAP-samples/abap-platform-analytics-data-modeling/wiki/4.-Hierarchies)
+* STR - [Structures](https://github.com/SAP-samples/abap-platform-analytics-data-modeling/wiki/5.-Structures) (1. Measures, 2. Characteristics, 3. Cell)
+* OLP - [OLAP Features](https://github.com/SAP-samples/abap-platform-analytics-data-modeling/wiki/6.-OLAP-Features)

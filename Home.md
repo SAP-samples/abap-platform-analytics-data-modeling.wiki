@@ -22,5 +22,5 @@ The analytical queries are mostly located in the sub-package [/DMO/ANA_FLIGHT_QU
 
 # Additional Sources
 * The Learning Journey [Developing analytical queries using ABAP CDS](https://learning.sap.com/learning-journeys/developing-analytical-queries-using-abap-core-data-services)
-* The Developer Guide for [Embedded Analytics](https://help.sap.com/docs/abap-cloud/abap-analytics/abap-analytics) 
+* The [Developer Guide](https://help.sap.com/docs/abap-cloud/abap-analytics/abap-analytics) for Embedded Analytics
 

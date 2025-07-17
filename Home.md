@@ -5,6 +5,7 @@ The basic steps are:
 1. Clone the SAP flight model into your SAP System & activate it.
 2. Afterwards, clone the ABAP Platform Examples for Analytical Data Modeling (this repo) into the same system and activate the objects as well.
 3. Finally, generate data & configure the currency conversion rates.
+
 Please check the [README.md](https://github.com/SAP-samples/abap-platform-analytics-data-modeling/blob/main/README.md) for an in-depth setup guide. 
 
 Now, you can display the analytical queries & explore how the features work. Each query in this repository focusses on different aspects of embedded analytics & shows how the features are used to realize analytical use-cases. 

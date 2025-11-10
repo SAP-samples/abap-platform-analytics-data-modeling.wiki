@@ -4,13 +4,15 @@ The [ABAP Platform Examples for Analytical Data Modeling](https://github.com/SAP
 The main features that are shown in this repository relate to the analytical queries. The procedure to explore the feature is to find the right query using the different content sections in this wiki.
 Once you found the feature using the navigation tree on the right, you can review the description as well as the linked source code and finally open the query using the data preview in your own system. This will open the query in the multidimensional Fiori app where you can see the feature as the end user will use it.
 
-The analytical queries are mostly located in the sub-package [/DMO/ANA_FLIGHT_QUERY](https://github.com/SAP-samples/abap-platform-analytics-data-modeling/tree/main/src/query) and are organized with the following naming conventions:
-* CKF & RKF - [Calculated and Restricted Key Figures](https://github.com/SAP-samples/abap-platform-analytics-data-modeling/wiki/Calculated-Key-Figures) - Working with formulas
-* DIM - [Dimensions](https://github.com/SAP-samples/abap-platform-analytics-data-modeling/wiki/Dimensions) - How to deal with texts, attributes, etc.
-* PAR - [Parameters and Variables](https://github.com/SAP-samples/abap-platform-analytics-data-modeling/wiki/Parameters-and-Variables)
-* HIE - [Hierarchies](https://github.com/SAP-samples/abap-platform-analytics-data-modeling/wiki/4.-Hierarchies)
-* STR - [Structures](https://github.com/SAP-samples/abap-platform-analytics-data-modeling/wiki/5.-Structures) (1. Measures, 2. Characteristics, 3. Cell)
-* OLP - [OLAP Features](https://github.com/SAP-samples/abap-platform-analytics-data-modeling/wiki/6.-OLAP-Features)
+The views that form the star schema are located in the root package whereas the analytical queries are mostly located in the sub-package [/DMO/ANA_FLIGHT_QUERY](https://github.com/SAP-samples/abap-platform-analytics-data-modeling/tree/main/src/query):
+
+0. [Star Schema](https://github.com/SAP-samples/abap-platform-analytics-data-modeling/wiki/0.-Star-Schema) - The analytical data model (Star- or Snowflake Schema): Cubes, dimensions, hierarchies and text views
+1. [Calculated and Restricted Key Figures (CKF & RKF)](https://github.com/SAP-samples/abap-platform-analytics-data-modeling/wiki/Calculated-Key-Figures) - Working with formulas
+2. [Dimensions (DIM)](https://github.com/SAP-samples/abap-platform-analytics-data-modeling/wiki/Dimensions) - How to deal with texts, attributes, etc.
+3. [Parameters and Variables (PAR)](https://github.com/SAP-samples/abap-platform-analytics-data-modeling/wiki/Parameters-and-Variables) - How to define and work with parameters and variables
+4. [Hierarchies (HIE)](https://github.com/SAP-samples/abap-platform-analytics-data-modeling/wiki/4.-Hierarchies) - How to define and use hierarchies
+5. [Structures (STR)](https://github.com/SAP-samples/abap-platform-analytics-data-modeling/wiki/5.-Structures) - Working with structures: Measures, Characteristics and Cell
+6. [OLAP Features (OLP)](https://github.com/SAP-samples/abap-platform-analytics-data-modeling/wiki/6.-OLAP-Features) - Advanced features or the analytical engine
 
 # Additional Sources
 * The Learning Journey [Developing analytical queries using ABAP CDS](https://learning.sap.com/learning-journeys/developing-analytical-queries-using-abap-core-data-services)
